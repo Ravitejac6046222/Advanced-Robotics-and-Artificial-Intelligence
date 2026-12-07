@@ -1,0 +1,171 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  info [
+    "ViSort-ePuck arena"
+  ]
+  basicTimeStep 64
+}
+Viewpoint {
+  fieldOfView 0.785
+  orientation 0.4883608079275955 -0.7549068487622056 -0.43774349906334714 4.331374806341744
+  position -0.18142366185515402 0.1967441036199914 3.9865287375229777
+  far 100
+}
+Background {
+  skyColor [
+    0.3 0.45 0.6
+  ]
+}
+DirectionalLight {
+  direction 0 -1 -0.5
+  intensity 1.2
+  castShadows TRUE
+}
+Solid {
+  translation 0 -0.01 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.85 0.8 0.7
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 2 0.02 2
+      }
+    }
+  ]
+  name "floor"
+  boundingObject Box {
+    size 2 0.02 2
+  }
+}
+Solid {
+  translation 0.5 0.035 -2273842.1833717385
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.05 0.05
+      }
+    }
+  ]
+  name "red_box"
+  boundingObject Box {
+    size 0.05 0.05 0.05
+  }
+  physics Physics {
+  }
+  linearVelocity 0 0 -1069.2115199999969
+}
+Solid {
+  translation -0.5 0.035 -2273842.1833717385
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 1 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.05 0.05
+      }
+    }
+  ]
+  name "green_box"
+  boundingObject Box {
+    size 0.05 0.05 0.05
+  }
+  physics Physics {
+  }
+  linearVelocity 0 0 -1069.2115199999969
+}
+Solid {
+  translation 0 0.035 -2273843.2833717386
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 1
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.05 0.05
+      }
+    }
+  ]
+  name "blue_box"
+  boundingObject Box {
+    size 0.05 0.05 0.05
+  }
+  physics Physics {
+  }
+  linearVelocity 0 0 -1069.2115199999969
+}
+Solid {
+  translation 0.8 0.011 0.8
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.45 0.45
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.002 0.3
+      }
+    }
+  ]
+  name "red_dropzone"
+}
+Solid {
+  translation -0.8 0.011 0.8
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.45 1 0.45
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.002 0.3
+      }
+    }
+  ]
+  name "green_dropzone"
+}
+Solid {
+  translation 0 0.011 -0.9
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.45 0.45 1
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.002 0.3
+      }
+    }
+  ]
+  name "blue_dropzone"
+}
+E-puck {
+  hidden position_0_0 2882.034608805135
+  hidden position_0_1 3169.205683253624
+  hidden linearVelocity_0 -1.9890614421512825e-05 4.534946167539318e-06 -1069.2115285862697
+  hidden angularVelocity_0 -0.004109446946355902 0.058146208625760795 0.04023042988655703
+  hidden rotation_1 0 1 0 4.3357381168845155
+  hidden linearVelocity_1 0.00029835907597465603 -6.802415826003896e-05 -1069.2113912059842
+  hidden angularVelocity_1 0.1780782981622317 -2.5196989351033707 -1.7433395969092482
+  hidden rotation_2 0 1 0 2.4802884351125174
+  hidden linearVelocity_2 0.00029835935667072485 -6.802422676614115e-05 -1069.2113912058746
+  hidden angularVelocity_2 0.1780782981622729 -2.5196989351033605 -1.7433395969092587
+  translation 2.886809456528545 -2.7925118174308787 -154788.37883740023
+  rotation -0.22074342096868635 -0.2968369464461437 0.9290641362810054 3.0631253044971447
+  controller "visort_epuck_controller"
+}

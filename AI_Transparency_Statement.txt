@@ -1,0 +1,36 @@
+AI TRANSPARENCY STATEMENT
+
+Module: 55-710358-SEM1-B Advanced Robotics and Artificial Intelligence 1
+Project: ViSort-ePuck Autonomous Sorting Robot
+Student: [Your Full Name]
+Date: December 2026
+
+HOW I USED AI IN THIS PROJECT
+
+I used Claude (by Anthropic) as a support tool while developing this project. I want to be clear about what I actually used it for and what I did myself.
+
+For structuring the code, I asked Claude to suggest how I could organise a Python controller for Webots into separate classes. It suggested splitting the neural network, the narrator, and the main robot logic into their own classes, which I found made the code easier to follow. I then built those classes myself based on that structure.
+
+For editing and refinement, I pasted sections of my code and asked Claude to point out syntax errors or suggest improvements to comments and formatting. I reviewed every suggestion before applying it, and in some cases I changed things back to how I had them.
+
+For learning support, I asked Claude questions like how the Webots Python API works for the camera and motor devices, what the difference is between ReLU and sigmoid activations, and why softmax is used at the output layer of a classifier. These were questions I could have found answers to in textbooks or documentation, and I used Claude in the same way I would use a search engine or a tutor.
+
+For debugging, I described errors I was seeing in the Webots Console and asked what they meant. For example, the controller not found error and the blank viewport issue. Claude explained what was causing them and I fixed them myself.
+
+
+WHAT I DID NOT USE AI FOR
+
+The project idea and overall task design were my own. The decision to use a six state FSM came from what I had studied in lectures. All the sensor threshold values were tuned by me through trial and error in the simulator. I ran and tested the simulation myself and I am confident I can explain every part of the submitted code at the demonstration.
+
+
+DECLARATION
+
+I confirm that the submitted work is my own. AI was used as a development and learning tool, not to complete the assignment on my behalf. I have reviewed and understood everything in the submission and I take full academic responsibility for it.
+
+
+AI TOOLS USED
+
+Tool: Claude (claude.ai) by Anthropic
+Purpose: Code structuring advice, editing support, debugging help, and answering technical questions about Webots and machine learning concepts.
+
+
